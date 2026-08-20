@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>WorkbenchDialog</class>
+ <widget class="QDialog" name="WorkbenchDialog">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>720</width><height>500</height></rect></property>
+  <property name="windowTitle"><string>TW GIS Workbench</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item><widget class="QLabel" name="labelTitle"><property name="text"><string>Proyecto final — flujo GIS reproducible</string></property></widget></item>
+   <item><widget class="QComboBox" name="layerCombo"/></item>
+   <item><widget class="QComboBox" name="fieldCombo"/></item>
+   <item>
+    <layout class="QHBoxLayout" name="bufferLayout">
+     <item><widget class="QLabel" name="labelDistance"><property name="text"><string>Distancia de buffer:</string></property></widget></item>
+     <item><widget class="QDoubleSpinBox" name="distanceSpin"><property name="maximum"><double>1000000.000000000000000</double></property><property name="value"><double>100.000000000000000</double></property></widget></item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item><widget class="QPushButton" name="refreshButton"><property name="text"><string>Actualizar capas</string></property></widget></item>
+     <item><widget class="QPushButton" name="bufferButton"><property name="text"><string>Crear buffer</string></property></widget></item>
+     <item><widget class="QPushButton" name="exportButton"><property name="text"><string>Exportar selección</string></property></widget></item>
+     <item><widget class="QPushButton" name="reportButton"><property name="text"><string>Reporte proyecto</string></property></widget></item>
+    </layout>
+   </item>
+   <item><widget class="QProgressBar" name="progressBar"><property name="value"><number>0</number></property></widget></item>
+   <item><widget class="QPlainTextEdit" name="logEdit"><property name="readOnly"><bool>true</bool></property></widget></item>
+   <item><widget class="QDialogButtonBox" name="buttonBox"><property name="standardButtons"><set>QDialogButtonBox::Close</set></property></widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

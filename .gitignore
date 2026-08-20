@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.vscode/
+.idea/
+*.qgz~
+*.qgs~
+*.log
+data/generated/
+# IMPORTANTE:
+# NO ignorar src/logo-tecprog-world.png porque README.md lo necesita en GitHub.

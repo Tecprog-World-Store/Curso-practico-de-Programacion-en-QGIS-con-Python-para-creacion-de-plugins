@@ -1,0 +1,13 @@
+[general]
+name=TW 06 - Web Catalog
+description=Obtiene HTML publico y extrae enlaces mediante Qt Network.
+version=0.1.0
+qgisMinimumVersion=3.34
+author=Tecprog World E.I.R.L.
+email=grupotecprog@gmail.com
+about=Material didactico del curso practico de Programacion en QGIS con Python para creacion de plugins.
+category=Web
+icon=icon.svg
+experimental=False
+deprecated=False
+hasProcessingProvider=no

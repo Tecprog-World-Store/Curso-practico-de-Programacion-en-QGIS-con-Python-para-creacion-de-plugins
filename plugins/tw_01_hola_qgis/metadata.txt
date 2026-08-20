@@ -1,0 +1,13 @@
+[general]
+name=TW 01 - Hola QGIS
+description=Plugin minimo: boton, toolbar y mensaje.
+version=0.1.0
+qgisMinimumVersion=3.34
+author=Tecprog World E.I.R.L.
+email=grupotecprog@gmail.com
+about=Material didactico del curso practico de Programacion en QGIS con Python para creacion de plugins.
+category=Vector
+icon=icon.svg
+experimental=False
+deprecated=False
+hasProcessingProvider=no
